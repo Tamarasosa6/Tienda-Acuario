@@ -1,0 +1,7 @@
+[
+{ "id": 1, "categoria":"Remera", "nombre": "Remera Goku", "precio": 8000, "stock": 10, "imagen": "img/productos/remera-goku.jpg" },
+{ "id": 2, "categoria":"Buzo", "nombre": "Buzo Vegeta", "precio": 15000, "stock": 5, "imagen": "img/productos/buzo-vegeta.jpg" },
+{ "id": 3, "categoria":"Campera", "nombre": "Campera Saiyan", "precio": 20000, "stock": 3, "imagen": "img/productos/campera-saiyan.jpg" },
+{ "id": 4, "categoria":"Remera", "nombre": "Remera Bulma", "precio": 7500, "stock": 8, "imagen": "img/productos/remera-bulma.jpg" },
+{ "id": 5, "categoria":"Buzo", "nombre": "Buzo Freezer", "precio": 14000, "stock": 4, "imagen": "img/productos/buzo-freezer.jpg" }
+]

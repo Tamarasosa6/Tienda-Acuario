@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tienda Acuario</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="nav">
+<div class="nav-left">
+<h1 class="brand">Tienda Acuario</h1>
+</div>
+<div class="nav-center">
+<input id="search" placeholder="Buscar producto..." />
+</div>
+<div class="nav-right">
+<a href="carrito.html" class="cart-link">Carrito (<span id="cart-count">0</span>)</a>
+</div>
+</header>
+
+
+<main class="container">
+<section class="filters">
+<select id="categoria">
+<option value="all">Todos</option>
+<option value="Remera">Remeras</option>
+<option value="Buzo">Top</option>
+<option value="Campera">Blusas</option>
+</select>
+</section>
+
+
+<section id="productos" class="grid"></section>
+</main>
+
+
+<template id="producto-template">
+<article class="card">
+<img class="card-img" src="" alt="">
+<h3 class="card-title"></h3>
+<p class="card-price"></p>
+<p class="card-stock"></p>
+<div class="card-actions">
+<input type="number" min="1" value="1" class="cantidad-input" />
+<button class="btn agregar">Agregar</button>
+</div>
+</article>
+</template>
+
+
+<script src="js/utils.js"></script>
+<script src="js/stock.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
